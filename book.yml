@@ -1,0 +1,20 @@
+slug: al-lumaa-al-dimashqiya
+source_id: 15104
+source_key: "15104-ar-lome"
+title:
+  original: "اللمعة الدمشقية"
+  en: "Al-Lumaa al-Dimashqiya"
+author:
+  original: "شمس الدین محمد بن مكی شهید اول"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
