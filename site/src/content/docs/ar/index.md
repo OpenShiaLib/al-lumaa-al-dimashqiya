@@ -5,7 +5,13 @@ template: splash
 hero:
   title: "اللمعة الدمشقیة"
   tagline: "57 فصلاً · 268 صفحة طباعية · 0 حاشية"
-
+  actions:
+    - text: تنزيل EPUB
+      link: https://github.com/OpenShiaLib/al-lumaa-al-dimashqiya/releases/latest/download/al-lumaa-al-dimashqiya-ar.epub
+      icon: download
+    - text: تنزيل PDF
+      link: https://github.com/OpenShiaLib/al-lumaa-al-dimashqiya/releases/latest/download/al-lumaa-al-dimashqiya-ar.pdf
+      icon: download
 ---
 
 هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
