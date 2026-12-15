@@ -4,9 +4,9 @@
 
 | metric | value |
 |---|---|
-| chapters | 57 |
-| blocks | 1682 |
-| source → extracted chars | 235,926 → 235,934 (-0.003% lost) |
+| chapters | 55 |
+| blocks | 1480 |
+| source → extracted chars | 235,906 → 235,923 (0.0% lost) |
 | print page markers | 268 |
 | footnote refs / bodies | 0 / 0 |
 
@@ -14,11 +14,9 @@
 
 - none
 
-## Warnings (4)
+## Warnings (2)
 
-- duplicate chapter title x2: اشارة
-- 27 paragraph(s) shorter than 12 chars — check for fragments
-- 1 chapter(s) with <=2 blocks
+- 14 paragraph(s) shorter than 12 chars — check for fragments
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
 
 ---
