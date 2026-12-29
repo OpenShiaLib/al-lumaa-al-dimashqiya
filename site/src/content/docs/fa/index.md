@@ -1,14 +1,21 @@
 ---
-title: "al-lumaa-al-dimashqiya"
+title: "Al-Lumaa al-Dimashqiya"
 description: "این زبان هنوز ترجمه نشده است."
 template: splash
+prev: false
+next: false
 hero:
-  title: "al-lumaa-al-dimashqiya"
-  tagline: "این زبان هنوز ترجمه نشده است."
+  title: "Al-Lumaa al-Dimashqiya"
 ---
-# al-lumaa-al-dimashqiya
 
-> **این زبان هنوز ترجمه نشده است.**
->
-> [خواندن متن اصلی](../ar/)
+<div class="eshia-stub-card">
+  <p>این زبان هنوز ترجمه نشده است.</p>
+  <a class="eshia-primary-btn" href="../ar/">خواندن متن اصلی</a>
+</div>
 
+<nav class="eshia-lang-bar" aria-label="زبان‌های موجود">
+  <p class="eshia-lang-bar-title">زبان‌های موجود</p>
+  <div class="eshia-lang-pills">
+    <a class="eshia-lang-pill" dir="rtl" href="../ar/">العربية</a>
+  </div>
+</nav>

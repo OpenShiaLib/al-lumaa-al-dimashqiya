@@ -1,10 +1,12 @@
 ---
-title: "اللمعة الدمشقیة"
+title: "اللمعة الدمشقية"
 description: "Reference archive — publication is not endorsement."
 template: splash
+prev: false
+next: false
 hero:
-  title: "اللمعة الدمشقیة"
-  tagline: "55 فصلاً · 268 صفحة طباعية · 0 حاشية"
+  title: "اللمعة الدمشقية"
+  tagline: "54 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/al-lumaa-al-dimashqiya/releases/latest/download/al-lumaa-al-dimashqiya-ar.epub
@@ -14,67 +16,76 @@ hero:
       icon: download
 ---
 
-هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
+<nav class="eshia-lang-bar" aria-label="اللغات المتاحة">
+  <p class="eshia-lang-bar-title">اللغات المتاحة</p>
+  <div class="eshia-lang-pills">
+    <span class="eshia-lang-pill is-active" dir="rtl" aria-current="page">العربية</span>
+  </div>
+</nav>
 
-- [اللمعة الدمشقیة](./001-ch-001/)
-- [المقدمة](./002-ch-002/)
-- [کتاب الطهارة](./003-ch-003/)
-- [کتاب الصلاة](./004-ch-004/)
-- [کتاب الزکاة](./005-ch-005/)
-- [کتاب الخمس](./006-ch-006/)
-- [کتاب الصوم](./007-ch-007/)
-- [کتاب الاعتکاف](./008-ch-008/)
-<details>
-<summary>الفهرست الكامل (55 فصلاً)</summary>
+<div class="eshia-notice-banner">
+  <p>هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل. <a href="./purpose/">الهدف والقواعد</a></p>
+</div>
 
-<ul>
-      <li><a href="./009-ch-009/">کتاب الحج</a></li>
-      <li><a href="./010-ch-010/">کتاب الجهاد</a></li>
-      <li><a href="./011-ch-011/">کتاب الکفارات</a></li>
-      <li><a href="./012-ch-012/">کتاب النذر</a></li>
-      <li><a href="./013-ch-013/">کتاب القضاء</a></li>
-      <li><a href="./014-ch-014/">کتاب الشهادات</a></li>
-      <li><a href="./015-ch-015/">کتاب الوقف</a></li>
-      <li><a href="./016-ch-016/">کتاب العطیة</a></li>
-      <li><a href="./017-ch-017/">کتاب المتاجر</a></li>
-      <li><a href="./018-ch-018/">کتاب الدین</a></li>
-      <li><a href="./019-ch-019/">کتاب الرهن</a></li>
-      <li><a href="./020-ch-020/">کتاب الحجر</a></li>
-      <li><a href="./021-ch-021/">کتاب الضمان</a></li>
-      <li><a href="./022-ch-022/">کتاب الحوالة</a></li>
-      <li><a href="./023-ch-023/">کتاب الکفالة</a></li>
-      <li><a href="./024-ch-024/">کتاب الصلح</a></li>
-      <li><a href="./025-ch-025/">کتاب الشرکة</a></li>
-      <li><a href="./026-ch-026/">کتاب المضاربة</a></li>
-      <li><a href="./027-ch-027/">کتاب الودیعة</a></li>
-      <li><a href="./028-ch-028/">کتاب العاریة</a></li>
-      <li><a href="./029-ch-029/">کتاب المزارعة</a></li>
-      <li><a href="./030-ch-030/">کتاب المساقاة</a></li>
-      <li><a href="./031-ch-031/">کتاب الإجارة</a></li>
-      <li><a href="./032-ch-032/">کتاب الوکالة</a></li>
-      <li><a href="./033-ch-033/">کتاب الشفعة</a></li>
-      <li><a href="./034-ch-034/">کتاب السبق والرمایة</a></li>
-      <li><a href="./035-ch-035/">کتاب الجعالة</a></li>
-      <li><a href="./036-ch-036/">کتاب الوصایا</a></li>
-      <li><a href="./037-ch-037/">کتاب النکاح</a></li>
-      <li><a href="./038-ch-038/">کتاب الطلاق</a></li>
-      <li><a href="./039-ch-039/">کتاب الخلع والمباراة</a></li>
-      <li><a href="./040-ch-040/">کتاب الظهار</a></li>
-      <li><a href="./041-ch-041/">کتاب الایلاء</a></li>
-      <li><a href="./042-ch-042/">کتاب اللعان</a></li>
-      <li><a href="./043-ch-043/">کتاب العتق</a></li>
-      <li><a href="./044-ch-044/">کتاب التدبیر والمکاتبة والاستیلاد</a></li>
-      <li><a href="./045-ch-045/">کتاب الاقرار</a></li>
-      <li><a href="./046-ch-046/">کتاب الغصب</a></li>
-      <li><a href="./047-ch-047/">کتاب اللقطة</a></li>
-      <li><a href="./048-ch-048/">کتاب احیاء الموات</a></li>
-      <li><a href="./049-ch-049/">کتاب الصید والذبائح</a></li>
-      <li><a href="./050-ch-050/">کتاب الأطعمة والأشربة</a></li>
-      <li><a href="./051-ch-051/">کتاب المیراث</a></li>
-      <li><a href="./052-ch-052/">کتاب الحدود</a></li>
-      <li><a href="./053-ch-053/">کتاب القصاص</a></li>
-      <li><a href="./054-ch-054/">کتاب الدیات</a></li>
-      <li><a href="./055-ch-055/">تعريف مرکز</a></li>
-</ul>
-
-</details>
+<section class="eshia-toc-section">
+  <div class="eshia-toc-header">
+    <h2>فهرس المحتويات (54)</h2>
+    <input class="eshia-toc-filter" type="search" placeholder="ابحث في الفهرس…" aria-label="ابحث في الفهرس…" oninput="const q=this.value.trim().toLowerCase();document.querySelectorAll('.eshia-toc-grid li').forEach(li=>{li.style.display=!q||li.textContent.toLowerCase().includes(q)?'':'none';});" />
+  </div>
+  <ol class="eshia-toc-grid">
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">اللمعة الدمشقية</span></a></li>
+    <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">المقدمة</span></a></li>
+    <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">كتاب الطهارة</span></a></li>
+    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">كتاب الصلاة</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">كتاب الزكاة</span></a></li>
+    <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">كتاب الخمس</span></a></li>
+    <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">كتاب الصوم</span></a></li>
+    <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">كتاب الاعتكاف</span></a></li>
+    <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">كتاب الحج</span></a></li>
+    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">كتاب الجهاد</span></a></li>
+    <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">كتاب الكفارات</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">كتاب النذر</span></a></li>
+    <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">كتاب القضاء</span></a></li>
+    <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">كتاب الشهادات</span></a></li>
+    <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">كتاب الوقف</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">كتاب العطية</span></a></li>
+    <li><a class="eshia-toc-link" href="./017-ch-017/"><span class="eshia-toc-num">17</span><span class="eshia-toc-title">كتاب المتاجر</span></a></li>
+    <li><a class="eshia-toc-link" href="./018-ch-018/"><span class="eshia-toc-num">18</span><span class="eshia-toc-title">كتاب الدين</span></a></li>
+    <li><a class="eshia-toc-link" href="./019-ch-019/"><span class="eshia-toc-num">19</span><span class="eshia-toc-title">كتاب الرهن</span></a></li>
+    <li><a class="eshia-toc-link" href="./020-ch-020/"><span class="eshia-toc-num">20</span><span class="eshia-toc-title">كتاب الحجر</span></a></li>
+    <li><a class="eshia-toc-link" href="./021-ch-021/"><span class="eshia-toc-num">21</span><span class="eshia-toc-title">كتاب الضمان</span></a></li>
+    <li><a class="eshia-toc-link" href="./022-ch-022/"><span class="eshia-toc-num">22</span><span class="eshia-toc-title">كتاب الحوالة</span></a></li>
+    <li><a class="eshia-toc-link" href="./023-ch-023/"><span class="eshia-toc-num">23</span><span class="eshia-toc-title">كتاب الكفالة</span></a></li>
+    <li><a class="eshia-toc-link" href="./024-ch-024/"><span class="eshia-toc-num">24</span><span class="eshia-toc-title">كتاب الصلح</span></a></li>
+    <li><a class="eshia-toc-link" href="./025-ch-025/"><span class="eshia-toc-num">25</span><span class="eshia-toc-title">كتاب الشركة</span></a></li>
+    <li><a class="eshia-toc-link" href="./026-ch-026/"><span class="eshia-toc-num">26</span><span class="eshia-toc-title">كتاب المضاربة</span></a></li>
+    <li><a class="eshia-toc-link" href="./027-ch-027/"><span class="eshia-toc-num">27</span><span class="eshia-toc-title">كتاب الوديعة</span></a></li>
+    <li><a class="eshia-toc-link" href="./028-ch-028/"><span class="eshia-toc-num">28</span><span class="eshia-toc-title">كتاب العارية</span></a></li>
+    <li><a class="eshia-toc-link" href="./029-ch-029/"><span class="eshia-toc-num">29</span><span class="eshia-toc-title">كتاب المزارعة</span></a></li>
+    <li><a class="eshia-toc-link" href="./030-ch-030/"><span class="eshia-toc-num">30</span><span class="eshia-toc-title">كتاب المساقاة</span></a></li>
+    <li><a class="eshia-toc-link" href="./031-ch-031/"><span class="eshia-toc-num">31</span><span class="eshia-toc-title">كتاب الإجارة</span></a></li>
+    <li><a class="eshia-toc-link" href="./032-ch-032/"><span class="eshia-toc-num">32</span><span class="eshia-toc-title">كتاب الوكالة</span></a></li>
+    <li><a class="eshia-toc-link" href="./033-ch-033/"><span class="eshia-toc-num">33</span><span class="eshia-toc-title">كتاب الشفعة</span></a></li>
+    <li><a class="eshia-toc-link" href="./034-ch-034/"><span class="eshia-toc-num">34</span><span class="eshia-toc-title">كتاب السبق والرماية</span></a></li>
+    <li><a class="eshia-toc-link" href="./035-ch-035/"><span class="eshia-toc-num">35</span><span class="eshia-toc-title">كتاب الجعالة</span></a></li>
+    <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">كتاب الوصايا</span></a></li>
+    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">كتاب النكاح</span></a></li>
+    <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">كتاب الطلاق</span></a></li>
+    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">كتاب الخلع والمباراة</span></a></li>
+    <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">كتاب الظهار</span></a></li>
+    <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">كتاب الايلاء</span></a></li>
+    <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">كتاب اللعان</span></a></li>
+    <li><a class="eshia-toc-link" href="./043-ch-043/"><span class="eshia-toc-num">43</span><span class="eshia-toc-title">كتاب العتق</span></a></li>
+    <li><a class="eshia-toc-link" href="./044-ch-044/"><span class="eshia-toc-num">44</span><span class="eshia-toc-title">كتاب التدبير والمكاتبة والاستيلاد</span></a></li>
+    <li><a class="eshia-toc-link" href="./045-ch-045/"><span class="eshia-toc-num">45</span><span class="eshia-toc-title">كتاب الاقرار</span></a></li>
+    <li><a class="eshia-toc-link" href="./046-ch-046/"><span class="eshia-toc-num">46</span><span class="eshia-toc-title">كتاب الغصب</span></a></li>
+    <li><a class="eshia-toc-link" href="./047-ch-047/"><span class="eshia-toc-num">47</span><span class="eshia-toc-title">كتاب اللقطة</span></a></li>
+    <li><a class="eshia-toc-link" href="./048-ch-048/"><span class="eshia-toc-num">48</span><span class="eshia-toc-title">كتاب احياء الموات</span></a></li>
+    <li><a class="eshia-toc-link" href="./049-ch-049/"><span class="eshia-toc-num">49</span><span class="eshia-toc-title">كتاب الصيد والذبائح</span></a></li>
+    <li><a class="eshia-toc-link" href="./050-ch-050/"><span class="eshia-toc-num">50</span><span class="eshia-toc-title">كتاب الأطعمة والأشربة</span></a></li>
+    <li><a class="eshia-toc-link" href="./051-ch-051/"><span class="eshia-toc-num">51</span><span class="eshia-toc-title">كتاب الميراث</span></a></li>
+    <li><a class="eshia-toc-link" href="./052-ch-052/"><span class="eshia-toc-num">52</span><span class="eshia-toc-title">كتاب الحدود</span></a></li>
+    <li><a class="eshia-toc-link" href="./053-ch-053/"><span class="eshia-toc-num">53</span><span class="eshia-toc-title">كتاب القصاص</span></a></li>
+    <li><a class="eshia-toc-link" href="./054-ch-054/"><span class="eshia-toc-num">54</span><span class="eshia-toc-title">كتاب الديات</span></a></li>
+  </ol>
+</section>
